@@ -1,0 +1,206 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ngiti Dental Care</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap"
+    />
+  </head>
+
+  <body>
+    <p>
+      <strong
+        >Demo website for a fictional clinic. Do not enter personal
+        information.</strong
+      >
+    </p>
+    <nav>
+      <a href="#about_us">About Us</a>
+      <a href="#services">Services</a>
+      <a href="#branches">Branches</a>
+      <a href="#contact_info">Contact Us</a>
+      <a href="#appointment">Book Now</a>
+    </nav>
+
+    <header class="hero">
+      <video class="hero-video" autoplay muted loop playsinline>
+        <source src="hero_bg.mp4" type="video/mp4" />
+      </video>
+
+      <h1>Ngiti Dental Care</h1>
+      <p>
+        Welcome to Ngiti Dental Care! We provide top-notch dental services to
+        keep your smile healthy and bright.
+      </p>
+      <a class="hero-button" href="#appointment">Book an Appointment</a>
+    </header>
+
+    <h2 id="about_us">About Us</h2>
+    <p>
+      At Ngiti Dental Care, we are committed to providing exceptional dental
+      care in a comfortable and welcoming environment. Our team of experienced
+      professionals is dedicated to helping you achieve and maintain optimal
+      oral health.
+    </p>
+
+    <h2 id="services">Services</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>General Dentistry</h3>
+        <ul>
+          <li><strong>Dental Checkup:</strong> Starts from ₱500</li>
+          <li>
+            <strong> Cleaning (Oral Prophylaxis):</strong> Starts from ₱600
+          </li>
+          <li>
+            <strong>Tooth Filling (Pasta):</strong> Starts from ₱500 per tooth
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Oral Surgery & Root Canal</h3>
+        <ul>
+          <li>
+            <strong>Simple Tooth Extraction:</strong> Starts from ₱500 per tooth
+          </li>
+          <li><strong>Wisdom Tooth Surgery:</strong> Starts from ₱7,000</li>
+          <li>
+            <strong>Root Canal Treatment:</strong> Starts from ₱7,000 per canal
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Cosmetic & Tooth Replacement</h3>
+        <ul>
+          <li><strong>Dentures (Pustiso):</strong> Starts from ₱2,500</li>
+          <li>
+            <strong>Crowns / Bridges:</strong> Starts from ₱4,000 per tooth
+          </li>
+          <li><strong>Teeth Whitening:</strong> Starts from ₱10,000</li>
+          <li>
+            <strong>Dental Veneers:</strong> Starts from ₱12,000 per tooth
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Orthodontics</h3>
+        <ul>
+          <li>
+            <strong>Dental Braces:</strong> Starts from ₱40,000 (installment
+            plans available)
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 id="branches">Branches</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>BGC High Street Branch</h3>
+        <ul>
+          <li>
+            <strong>Address:</strong> Unit 402, Bonifacio Stopover Corporate
+            Center, 31st St. cor. 2nd Ave., BGC, Taguig
+          </li>
+          <li><strong>Mobile:</strong> +63 9XX 3XX 3XXX</li>
+          <li><strong>Email:</strong> bgc@example.com</li>
+          <li>
+            <strong>Hours:</strong> Mon – Sat: 9:00 AM – 7:00 PM | Sun: Closed
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Ayala Malls Solenad Branch</h3>
+        <ul>
+          <li>
+            <strong>Address:</strong> 2nd Floor, Building 3, Ayala Malls
+            Solenad, Nuvali, Santa Rosa, Laguna
+          </li>
+          <li><strong>Mobile:</strong> +63 9XX 3XX 3XXX</li>
+          <li><strong>Email:</strong> nuvali@example.com</li>
+          <li><strong>Hours:</strong> Daily: 10:00 AM – 8:00 PM</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>SM City Lipa Branch</h3>
+        <ul>
+          <li>
+            <strong>Address:</strong> Ground Floor, West Wing (near Wellness
+            Area), SM City Lipa, Ayala Highway, Lipa City, Batangas
+          </li>
+          <li><strong>Mobile:</strong> +63 9XX 3XX 3XXX</li>
+          <li><strong>Email:</strong> lipa@example.com</li>
+          <li><strong>Hours:</strong> Daily: 10:00 AM – 8:00 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 id="contact_info">Contact Us</h2>
+    <p>
+      For inquiries, appointments, or feedback, please reach out to us through
+      the following channels:
+    </p>
+    <ul>
+      <li><strong>Mobile:</strong> +63 9XX 3XX 3XXX</li>
+      <li><strong>Email:</strong> ngitidentalcare@example.com</li>
+      <li><strong>Messenger:</strong> example.com/ngitidentalcare</li>
+    </ul>
+
+    <h2 id="appointment">Book Now</h2>
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="age">Age</label>
+      <input type="number" id="age" name="age" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" />
+
+      <label for="tel">Contact Number</label>
+      <input type="tel" id="tel" name="phone" required />
+
+      <label for="service">Service</label>
+      <select id="service" name="service" required>
+        <option value="" disabled selected>Choose a service</option>
+        <option>Dental Checkup</option>
+        <option>Teeth Cleaning (Oral Prophylaxis)</option>
+        <option>Tooth Filling (Pasta)</option>
+        <option>Simple Tooth Extraction</option>
+        <option>Wisdom Tooth Surgery</option>
+        <option>Root Canal Treatment</option>
+        <option>Dentures (Pustiso)</option>
+        <option>Dental Crowns / Bridges</option>
+        <option>Teeth Whitening</option>
+        <option>Dental Veneers</option>
+        <option>Dental Braces</option>
+      </select>
+
+      <label for="date">Preferred Date</label>
+      <input type="date" id="date" name="preferred_date" required />
+
+      <label for="branch">Preferred Branch</label>
+      <select id="branch" name="branch" required>
+        <option value="" disabled selected>Choose a branch</option>
+        <option>BGC High Street</option>
+        <option>Ayala Malls Solenad</option>
+        <option>SM City Lipa</option>
+      </select>
+
+      <button type="submit">Request Appointment</button>
+      <p id="form-status"></p>
+    </form>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
