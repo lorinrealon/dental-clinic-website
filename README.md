@@ -6,7 +6,7 @@ A responsive one-page website for a fictional dental clinic.
 [Ngiti Dental Care Website](https://dental-clinic-website-ten-tan.vercel.app/)
 
 ## Screenshot
-![Ngiti Dental Care Preview](assets/dashboard-preview.png)
+![Ngiti Dental Care Preview](assets/website-preview.png)
 
 ## Features
 - Services, prices, branches, and contact details.
